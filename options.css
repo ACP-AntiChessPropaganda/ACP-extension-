@@ -1,0 +1,57 @@
+body {
+  direction: __MSG_@@bidi_dir__;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.option.indented {
+  margin-left: 30px;
+}
+
+input[type=radio], input[type=checkbox] {
+  margin: 0;
+  accent-color: #cc0000;
+  width: 25px;
+  height: 25px;
+}
+.title {
+  font-size: 30px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.title > img {
+  height: 60px;
+}
+
+.heading {
+  font-weight: 500;
+}
+.acp-footer {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.acp-divider {
+  width: 80%;
+  margin: 0 auto 12px auto;
+  border: none;
+  border-top: 1px dashed #555;
+}
+
+.acp-disclaimer {
+  font-size: 25px;
+  color: #D9D9D9;
+  line-height: 1.4;
+}
+
+/*# sourceMappingURL=options.css.map */
